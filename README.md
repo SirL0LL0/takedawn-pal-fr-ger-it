@@ -1,6 +1,6 @@
-This repo is halted, all the features and more are included in the new main release:
+<p align="center">This repo is halted, all the features and more are included in the new main release:</p>
 
-https://github.com/xenophobentx/takedawn
+<p align="center">https://github.com/xenophobentx/takedawn</p>
 
 <p align="center">
   <img src="assets/icon/takedawn.svg" alt="The Takedawn icon: a crimson letter T on a navy panel" width="128">
