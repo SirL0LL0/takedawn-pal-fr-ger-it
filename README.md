@@ -1,3 +1,7 @@
+This repo is halted, all the features and more are included in the new main release:
+
+https://github.com/xenophobentx/takedawn
+
 <p align="center">
   <img src="assets/icon/takedawn.svg" alt="The Takedawn icon: a crimson letter T on a navy panel" width="128">
 </p>
